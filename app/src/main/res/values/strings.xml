@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ad Reality Scanner</string>
+    <string name="accessibility_service_description">Scans on-screen sponsored ad claims to verify accuracy and log deceptive advertisements.</string>
+</resources>
